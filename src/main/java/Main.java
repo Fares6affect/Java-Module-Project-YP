@@ -7,7 +7,7 @@ public class Main {
         ArrayList<Car> arrayCar= new ArrayList<>(3);
         Race race = new Race();
         for(int i=0;i<3;i++){
-            String name="";
+            String name;
             System.out.println("— Введите название машины №"+(i+1)+":");
             while (true){
                 name = scanner.nextLine();
